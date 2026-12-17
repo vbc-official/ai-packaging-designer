@@ -1,0 +1,51 @@
+# AI Packaging Designer
+
+> **EN:** Design dieline layouts, shelf-impact packaging concepts, label copy, and compliance checklists | **VI:** Thiết kế ý tưởng bao bì nổi bật trên kệ hàng, bố cục nhãn mác và thông tin bắt buộc
+> **Target Users / Đối tượng:** Brands, Product Teams / Thương hiệu, Đội sản phẩm | **Group:** Global Bilingual | **Categories:** `Design, E-commerce, Business`
+
+Design dieline layouts, shelf-impact packaging concepts, label copy, and compliance checklists. Thiết kế ý tưởng bao bì nổi bật trên kệ hàng, bố cục nhãn mác và thông tin bắt buộc.
+
+---
+
+## When to Use / Khi nào sử dụng
+
+- **EN:** Activate when a user is launching a new SKU (food, beverage, cosmetics, supplement, electronics) and needs a packaging concept, panel layout, or label copy.
+- **EN:** Activate when a brand wants to refresh existing packaging for stronger retail shelf standout, e-commerce thumbnail clarity, or regulatory readiness.
+- **VI:** Kích hoạt khi người dùng ra mắt sản phẩm mới (thực phẩm, đồ uống, mỹ phẩm, thực phẩm chức năng, gia dụng) và cần lên concept bao bì, chia bố cục các mặt hoặc viết chữ trên nhãn.
+- **VI:** Kích hoạt khi thương hiệu muốn cải tiến bao bì để nổi bật hơn trên kệ siêu thị, rõ nét trên ảnh đại diện sàn TMĐT hoặc rà soát thông tin bắt buộc.
+
+## Workflow / Quy trình thực hiện
+
+1. 3-Second Shelf-Impact & Thumbnail Hierarchy (Phân cấp thị giác 3 giây)
+2. Dieline Panel Architecture (Quy hoạch bố cục các mặt khuôn bế)
+3. Mandatory Label Compliance Checklist (Kiểm tra thông tin bắt buộc)
+4. Unboxing Experience & Print Finish Specs (Trải nghiệm mở hộp & gia công)
+5. E-Commerce Thumbnail & Retail Shelf Dual-Optimization (Tối ưu song song Kệ hàng & TMĐT)
+
+## Inside This Skill / Tài liệu bên trong
+
+- [skills/ai-packaging-designer/SKILL.md](./skills/ai-packaging-designer/SKILL.md) - Operating manual, Smart Defaults, output blueprint, and validation checklist.
+- [skills/ai-packaging-designer/references/templates.md](./skills/ai-packaging-designer/references/templates.md) - Copy-ready English & Vietnamese templates and worked examples.
+
+---
+
+## Installation / Cài đặt
+
+```bash
+git clone https://github.com/vbc-official/ai-packaging-designer.git
+```
+
+### Antigravity (Plugin)
+Copy `ai-packaging-designer/` into your plugins directory / Chép thư mục `ai-packaging-designer/` vào:
+- **Windows:** `%USERPROFILE%\.gemini\config\plugins\ai-packaging-designer\`
+- **macOS / Linux:** `~/.gemini/config/plugins/ai-packaging-designer/`
+
+### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (Standalone Skill)
+Copy `skills/ai-packaging-designer/` into `~/.gemini/config/skills/`, `~/.claude/skills/`, or `.agents/skills/` in your project.
+
+---
+
+## License / Giấy phép
+
+Released under the **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (VBC).
+Part of [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
