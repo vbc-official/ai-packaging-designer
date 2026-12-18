@@ -1,15 +1,7 @@
 ---
 name: ai-packaging-designer
-description: "Design dieline layouts, shelf-impact packaging concepts, label copy, and compliance checklists. / Thiết kế ý tưởng bao bì nổi bật trên kệ hàng, bố cục nhãn mác và thông tin bắt buộc."
-metadata:
-  title: "AI Packaging Designer"
-  group: "Global Bilingual"
-  target_users: "Brands, Product Teams / Thương hiệu, Đội sản phẩm"
-  menu_categories:
-    - "Design"
-    - "E-commerce"
-    - "Business"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Packaging Designer: Design dieline layouts, shelf-impact packaging concepts, label copy, and compliance checklists. / Thiết kế ý tưởng bao bì nổi bật trên kệ hàng, bố cục nhãn mác và thông tin bắt buộc.
 ---
 
 # AI Packaging Designer
