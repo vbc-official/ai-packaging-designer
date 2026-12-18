@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-packaging-designer",
   "homepage": "https://github.com/vbc-official",
-  "description": "Design dieline layouts, shelf-impact packaging concepts, label copy, and compliance checklists. Thiết kế ý tưởng bao bì nổi bật trên kệ hàng, bố cục nhãn mác và thông tin bắt buộc. Target: Brands, Product Teams / Thương hiệu, Đội sản phẩm.",
+  "description": "Design dieline layouts, shelf-impact packaging concepts, label copy, and compliance checklists | Thiết kế ý tưởng bao bì nổi bật trên kệ hàng, bố cục nhãn mác và thông tin bắt buộc",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "EN: Activate when a user is launching a new SKU (food, beverage, cosmetics, supplement, electronics) and needs a packaging concept, panel layout, or label copy",
